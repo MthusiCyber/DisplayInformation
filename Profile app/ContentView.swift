@@ -16,6 +16,7 @@ struct ContentView: View {
                     .font(.largeTitle)
                     .foregroundColor(.blue)
                 Image(systemName: "sun.max.fill")
+                    .resizable()
                     .renderingMode(.original)
                     .aspectRatio(contentMode: .fit)
             }
