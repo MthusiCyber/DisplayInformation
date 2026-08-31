@@ -10,16 +10,9 @@ import SwiftUI
 struct ContentView: View {
     var body: some View {
         VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Spacer()
-            Text("Hello, Mthusi!")
-            Spacer()
-            Text("lets get this done")
-            Spacer()
-            Text("Additions")
-            Spacer()
+          Text("Welcome to the profile app")
+            .font(.largeTitle)
+            .foregroundColor(.blue)
         }
         .padding()
     }
