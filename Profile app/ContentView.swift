@@ -14,6 +14,8 @@ struct ContentView: View {
                 .imageScale(.large)
                 .foregroundStyle(.tint)
             Text("Hello, Mthusi!")
+            Spacer()
+            Text("lets get this done")
         }
         .padding()
     }
