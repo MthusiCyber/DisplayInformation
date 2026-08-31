@@ -13,6 +13,9 @@ struct ContentView: View {
           Text("Welcome to the profile app")
             .font(.largeTitle)
             .foregroundColor(.blue)
+            Image(systemName: "sun.max.fill")
+                .renderingMode(.original)
+                .aspectRatio(contentMode: .fit)
         }
         .padding()
     }
