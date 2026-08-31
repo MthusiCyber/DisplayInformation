@@ -9,15 +9,18 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-          Text("Welcome to the profile app")
-            .font(.largeTitle)
-            .foregroundColor(.blue)
-            Image(systemName: "sun.max.fill")
-                .renderingMode(.original)
-                .aspectRatio(contentMode: .fit)
+        ZStack{
+            Color.black.edgesIgnoringSafeArea(.all)
+            VStack {
+                Text("Welcome to the profile app")
+                    .font(.largeTitle)
+                    .foregroundColor(.blue)
+                Image(systemName: "sun.max.fill")
+                    .renderingMode(.original)
+                    .aspectRatio(contentMode: .fit)
+            }
+            .padding()
         }
-        .padding()
     }
 }
 
